@@ -4,6 +4,9 @@ on:
     types: [test-command]
 jobs:
   testCreateOrUpdateComment:
+    permissions:
+      contents: read
+      issues: write
     runs-on: ubuntu-latest
     steps:
       # Get the target repository and branch
